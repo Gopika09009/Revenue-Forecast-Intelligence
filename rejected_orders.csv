@@ -1,0 +1,16 @@
+Order ID,Order Date,Customer ID,Segment,Region,State,City,Sales Channel,Product ID,Category,Product,Quantity,Unit Price INR,Unit Cost INR,Discount Rate
+BAD-014,,C00848,Consumer,North,Delhi,New Delhi,Online,P002,Electronics,Laptop,1,54999,41799.24,0.25
+BAD-001,2025-10-10,C01267,Consumer,South,Karnataka,Bengaluru,Online,P005,Electronics,Bluetooth Speaker,0,3499,2064.41,0.0
+BAD-005,2024-02-28,C04510,Consumer,West,Maharashtra,Mumbai,Marketplace,P004,Electronics,Smartwatch,0,4999,2899.42,0.2
+BAD-003,2025-08-29,C00157,Consumer,North,Delhi,New Delhi,Online,P003,Electronics,Wireless Earbuds,0,2499,1399.44,0.1
+BAD-011,,C02091,Corporate,South,Tamil Nadu,Chennai,Marketplace,P007,Home & Living,Mixer Grinder,1,4499,2879.36,0.2
+BAD-009,2025-11-08,C02776,Corporate,West,Maharashtra,Mumbai,Marketplace,P005,Electronics,Bluetooth Speaker,3,-1,2064.41,0.05
+BAD-012,,C05054,Consumer,West,Gujarat,Ahmedabad,Online,P013,Fashion,Denim Jeans,1,1999,999.5,0.2
+BAD-015,,C04137,Consumer,West,Gujarat,Ahmedabad,Online,P010,Fashion,Running Shoes,3,3999,2119.47,0.0
+BAD-006,2025-08-10,C02268,Consumer,South,Tamil Nadu,Chennai,Retail Store,P013,Fashion,Denim Jeans,2,-1,999.5,0.1
+BAD-008,2024-10-25,C03159,Consumer,South,Karnataka,Bengaluru,Online,P014,Beauty & Wellness,Skin Care Kit,1,-1,839.58,0.0
+BAD-002,2024-06-04,C02730,Consumer,West,Maharashtra,Mumbai,Online,P004,Electronics,Smartwatch,0,4999,2899.42,0.2
+BAD-004,2024-07-06,C03109,Consumer,North,Delhi,New Delhi,Marketplace,P001,Electronics,Smartphone,0,24999,17499.3,0.05
+BAD-010,2024-06-29,C02934,Small Business,West,Gujarat,Ahmedabad,Marketplace,P015,Beauty & Wellness,Grooming Kit,5,-1,1649.45,0.2
+BAD-013,,C01627,Consumer,South,Tamil Nadu,Coimbatore,Retail Store,P005,Electronics,Bluetooth Speaker,2,3499,2064.41,0.1
+BAD-007,2025-09-23,C02562,Corporate,South,Tamil Nadu,Chennai,Retail Store,P002,Electronics,Laptop,2,-1,41799.24,0.2

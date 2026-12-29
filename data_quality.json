@@ -1,0 +1,11 @@
+{
+  "raw_rows": 20135,
+  "duplicate_orders_removed": 120,
+  "invalid_rows_rejected": 15,
+  "missing_discount_rates_filled_zero": 100,
+  "cleaned_rows": 20000,
+  "remaining_null_cells": 0,
+  "complete_weeks": 104,
+  "partial_week_orders_excluded": 113,
+  "historical_revenue_inr": 352812381.95
+}

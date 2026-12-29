@@ -1,0 +1,22 @@
+{
+  "selected_model": "Recent 12-week mean",
+  "test_weeks": 12,
+  "train_weeks": 92,
+  "validation_folds": [
+    56,
+    68,
+    80
+  ],
+  "history_start": "2024-01-01",
+  "last_complete_week_end": "2025-12-28",
+  "forecast_start": "2025-12-29",
+  "forecast_end": "2026-03-22",
+  "total_forecast_inr": 57220558.65,
+  "previous_12_week_revenue_inr": 57220558.65,
+  "forecast_vs_previous_12_pct": 2.220446049250313e-14,
+  "error_band_radius_inr": 1922336.7841666667,
+  "MAE_INR": 1025238.2826388887,
+  "RMSE_INR": 1261008.2338414458,
+  "MAPE_pct": 19.587881189854098,
+  "WAPE_pct": 21.50076769945458
+}
